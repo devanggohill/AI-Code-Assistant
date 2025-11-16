@@ -12,7 +12,7 @@ st.write("Generate, Debug, or Explain Code")
 # -----------------------------------------------------
 # Gemini API Setup (Direct Key)
 # -----------------------------------------------------
-API_KEY = "AIzaSyCyN90TmwcE2bu-FSlJG2DwHsYCJNXkWvE"
+API_KEY = "YOUR API KEY HERE"
 client = genai.Client(api_key=API_KEY)
 
 # -----------------------------------------------------
@@ -150,3 +150,4 @@ if st.button("Generate Output"):
 
             st.subheader("✅ Output")
             st.write(response.text)
+
